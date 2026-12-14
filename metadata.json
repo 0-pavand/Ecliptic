@@ -1,0 +1,1 @@
+{"name":"ECLIPTIC","description":"AI Exoplanet Transit Vetting Observatory powered by a Two-View 1D CNN (AstroNet architecture) trained on NASA Kepler Q1–Q17 DR24 light curves.","requestFramePermissions":[],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}
